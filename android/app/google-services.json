@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "499403541883",
+    "firebase_url": "https://shop-app-45d6c-default-rtdb.firebaseio.com",
+    "project_id": "shop-app-45d6c",
+    "storage_bucket": "shop-app-45d6c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499403541883:android:470a984d8cce75e0b1c1de",
+        "android_client_info": {
+          "package_name": "com.example.teslo_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi4qq9WdQFrxjePBlQfMKGBuJ1vbLOmf0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
